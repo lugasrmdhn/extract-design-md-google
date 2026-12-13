@@ -469,3 +469,10 @@ Before delivering the DESIGN.md, verify:
   then spot-check components for overrides.
 - **CSS custom properties are intentional.** If a developer defined
   `--brand-primary`, they're telling you this is a design token. Respect that.
+
+## House adaptation — how lugas works
+
+- **Observed values only.** Every color, size, font, and spacing in the DESIGN.md must come from computed styles, source code, or a screenshot you actually took. Anything not observed is written as `not observed` — never filled with a plausible guess.
+- **Final cross-check:** before delivering, compare the DESIGN.md against a rendered screenshot of the source (live URL or a local preview of the codebase). A token that contradicts the render is a failed extraction — fix the doc.
+- The DESIGN.md is the deliverable: hand it over by path in the same message, and report briefly in casual Indonesian which sources (files/URL) the values came from.
+- This skill pairs with `google-design-workflow` Route A step 2; house rules win if a pattern here conflicts with them.
